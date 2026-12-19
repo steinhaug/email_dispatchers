@@ -1,0 +1,26 @@
+{
+    "name": "steinhaug/email_routes_hq",
+    "description": "Transactional email dispatch with MySQL-backed volume limits and delivery history.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "files": ["src/functions.php"],
+        "psr-4": {
+            "Steinhaug\\EmailRoutesHq\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Kim Steinhaug",
+            "email": "kim@steinhaug.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-mysqli": "*",
+        "ext-curl": "*",
+        "wildbit/postmark-php": "^7.0",
+        "phpmailer/phpmailer": "^7.2",
+        "guzzlehttp/guzzle": "^7.8"
+    }
+}
